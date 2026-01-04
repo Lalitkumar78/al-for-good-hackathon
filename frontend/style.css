@@ -1,0 +1,6 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+.low { color: red; }
+.high { color: green; }
